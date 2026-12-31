@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.ananda.mytransformation",
+        "sha256_cert_fingerprints": ["BE:32:86:97:35:E1:95:17:A5:47:7E:FC:BE:0F:4F:53:CF:ED:F8:D9:AC:AF:96:E2:69:0C:CE:57:71:B7:3E:41"]
+      }
+    }]
